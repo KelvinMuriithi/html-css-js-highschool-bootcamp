@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Home</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <style>
+    .image-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 20px;
+        background-color: lightgray;
+    }
+    </style>
+    <body>
+        <nav class="navbar">
+            <ul class="navbar-ul">
+                <li class="navbar-ul-items">
+                    <a href="index.html">Home</a>
+                </li>
+                <li class="navbar-ul-items">
+                    <a href="services.html">Services</a>
+                </li>
+                <li class="navbar-ul-items"> 
+                    <a href="about.html">About us</a>
+                </li>
+                <li class="navbar-ul-items">
+                    <a href="contact.html">Contact us</a>
+                </li>
+            </ul>
+        </nav>
+        <h1 id="greetings">Hello, world!</h1>
+        <h1 id ="greetings" style="color:aliceblue;background-color: black; width: auto;height: auto;">Hello world!</h1>
+        <p style="background-color: brown;width: 100px;height: 150px;">This is a paragraph</p>
+        <h2>My pets in a ordered list</h2>
+        <ol style="font-size: large;">
+            <li>Rabbit</li>
+            <li>Cow</li>
+            <li>Dog</li>
+            <li>Cat</li>
+            <li>Fish</li>
+            <li>Hamster</li>
+            <li>Parrot</li>
+        </ol>
+        <h2>My pets in unordered list</h2>
+        <ul>
+            <li>Rabbit</li>
+            <li>Cow</li>
+            <li>Dog</li>
+            <li>Cat</li>
+            <li>Fish</li>
+            <li>Hamster</li>
+            <li>Parrot</li>
+        </ul>
+        <div class="image-container">
+            <p>This is my image</p>
+            <img src="https://imgs.search.brave.com/aPMY0iaqLDe0DT8vy_UL25Q3t4TVIY6D1abWQNK5dzs/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90NC5m/dGNkbi5uZXQvanBn/LzAxLzAyLzYyLzgx/LzM2MF9GXzEwMjYy/ODE1NV9aUGlBYU5F/RFJTWlUyUzBMQWti/Y2d2d0x5TW1yOWMy/WS5qcGc" alt="Cute pet" style="width: 200px; height: 200px;">
+        </div>
+    </body>
+    <script>
+        DOMCONTENTLOADED = () => {
+            alert("DOM fully loaded and parsed");
+        };
+        document.getElementById("greetings").innerHTML = "Hello, Kelvin!";
+    </script>
+
+</html>
